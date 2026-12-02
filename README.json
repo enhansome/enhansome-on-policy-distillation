@@ -21,7 +21,7 @@
                 "open_issues": 120,
                 "owner": "microsoft",
                 "repo": "LMOps",
-                "stars": 4480,
+                "stars": 4481,
                 "topics": [
                   "agi",
                   "gpt",
@@ -57,11 +57,11 @@
                 "id": 151619717,
                 "language": "Jupyter Notebook",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T12:17:24Z",
+                "last_commit": "2026-11-30T23:25:38Z",
                 "open_issues": 2026,
                 "owner": "google-research",
                 "repo": "google-research",
-                "stars": 39607,
+                "stars": 39627,
                 "topics": [
                   "ai",
                   "machine-learning",
@@ -86,7 +86,7 @@
                 "open_issues": 120,
                 "owner": "microsoft",
                 "repo": "LMOps",
-                "stars": 4480,
+                "stars": 4481,
                 "topics": [
                   "agi",
                   "gpt",
@@ -140,7 +140,7 @@
                 "open_issues": 4,
                 "owner": "Peregrine123",
                 "repo": "ROPD_official",
-                "stars": 92,
+                "stars": 93,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:21:21.736Z"
@@ -534,7 +534,7 @@
                 "open_issues": 2,
                 "owner": "LeapLabTHU",
                 "repo": "OPDVR",
-                "stars": 46,
+                "stars": 45,
                 "topics": []
               },
               "first_seen": "2026-08-30T13:58:58.173Z"
@@ -1042,10 +1042,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-07-01T13:51:47Z",
-                "open_issues": 11,
+                "open_issues": 15,
                 "owner": "lasgroup",
                 "repo": "SDPO",
-                "stars": 1157,
+                "stars": 1159,
                 "topics": [
                   "distillation",
                   "llm",
@@ -1092,7 +1092,7 @@
                 "open_issues": 7,
                 "owner": "idanshen",
                 "repo": "Self-Distillation",
-                "stars": 739,
+                "stars": 740,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:21:21.736Z"
@@ -1113,7 +1113,7 @@
                 "open_issues": 1,
                 "owner": "THU-BPM",
                 "repo": "RLCSD",
-                "stars": 118,
+                "stars": 119,
                 "topics": [
                   "large-language-models",
                   "llm",
@@ -1226,7 +1226,7 @@
                 "open_issues": 2,
                 "owner": "zzy1127",
                 "repo": "OPHSD-On-Policy-Harness-Self-Distillation",
-                "stars": 27,
+                "stars": 28,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:21:21.736Z"
@@ -1512,7 +1512,7 @@
                 "open_issues": 120,
                 "owner": "microsoft",
                 "repo": "LMOps",
-                "stars": 4480,
+                "stars": 4481,
                 "topics": [
                   "agi",
                   "gpt",
@@ -1545,7 +1545,7 @@
                 "open_issues": 120,
                 "owner": "microsoft",
                 "repo": "LMOps",
-                "stars": 4480,
+                "stars": 4481,
                 "topics": [
                   "agi",
                   "gpt",
@@ -1578,7 +1578,7 @@
                 "open_issues": 1,
                 "owner": "bingreeky",
                 "repo": "LOPD",
-                "stars": 62,
+                "stars": 63,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:21:21.736Z"
@@ -1927,7 +1927,7 @@
                 "open_issues": 2,
                 "owner": "Simplified-Reasoning",
                 "repo": "LUFFY",
-                "stars": 476,
+                "stars": 477,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:21:21.736Z"
@@ -2081,7 +2081,7 @@
                 "open_issues": 25,
                 "owner": "uclaml",
                 "repo": "SPIN",
-                "stars": 1254,
+                "stars": 1255,
                 "topics": [
                   "deep-learning",
                   "fine-tuning",
@@ -2116,11 +2116,11 @@
                 "id": 1238996909,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-10-15T09:42:26Z",
+                "last_commit": "2026-12-02T03:12:27Z",
                 "open_issues": 11,
                 "owner": "ZJU-REAL",
                 "repo": "SDAR",
-                "stars": 384,
+                "stars": 385,
                 "topics": [
                   "agentic-ai",
                   "agentic-skill",
@@ -3048,7 +3048,7 @@
                 "open_issues": 21,
                 "owner": "stepfun-ai",
                 "repo": "Step-Audio-R1",
-                "stars": 702,
+                "stars": 703,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:21:21.736Z"
@@ -3118,7 +3118,7 @@
                 "open_issues": 15,
                 "owner": "Lakonik",
                 "repo": "LakonLab",
-                "stars": 620,
+                "stars": 625,
                 "topics": [
                   "diffusion-models",
                   "distillation",
@@ -3361,8 +3361,8 @@
                 "homepage": "https://arxiv.org/abs/2311.13373",
                 "id": 724958191,
                 "language": "Python",
-                "license": null,
-                "last_commit": "2024-04-19T08:41:24Z",
+                "license": "MIT",
+                "last_commit": "2026-12-01T03:47:44Z",
                 "open_issues": 3,
                 "owner": "ZJLAB-AMMI",
                 "repo": "LLM4Teach",
@@ -3471,7 +3471,7 @@
                 "open_issues": 104,
                 "owner": "SafeAILab",
                 "repo": "EAGLE",
-                "stars": 2588,
+                "stars": 2587,
                 "topics": [
                   "large-language-models",
                   "llm-inference",
@@ -3496,7 +3496,7 @@
                 "open_issues": 12,
                 "owner": "hao-ai-lab",
                 "repo": "JetSpec",
-                "stars": 266,
+                "stars": 270,
                 "topics": [
                   "efficient-llm-inference",
                   "fast-inference",
@@ -3522,7 +3522,7 @@
                 "open_issues": 3,
                 "owner": "Simplified-Reasoning",
                 "repo": "Draft-OPD",
-                "stars": 87,
+                "stars": 89,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:21:21.736Z"
@@ -3615,11 +3615,11 @@
                 "id": 949546994,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T21:18:01Z",
-                "open_issues": 1499,
+                "last_commit": "2026-12-02T06:02:41Z",
+                "open_issues": 1504,
                 "owner": "NVIDIA-NeMo",
                 "repo": "RL",
-                "stars": 2172,
+                "stars": 2175,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:21:21.736Z"
@@ -3664,10 +3664,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T08:05:38Z",
-                "open_issues": 607,
+                "open_issues": 610,
                 "owner": "THUDM",
                 "repo": "slime",
-                "stars": 8893,
+                "stars": 8902,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:21:21.736Z"
@@ -3684,11 +3684,11 @@
                 "id": 970890722,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T20:19:14Z",
-                "open_issues": 689,
+                "last_commit": "2026-12-01T18:46:26Z",
+                "open_issues": 687,
                 "owner": "skyrl-project",
                 "repo": "SkyRL",
-                "stars": 2585,
+                "stars": 2587,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:21:21.736Z"
@@ -3705,11 +3705,11 @@
                 "id": 937952934,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T14:23:13Z",
-                "open_issues": 207,
+                "last_commit": "2026-12-02T03:20:08Z",
+                "open_issues": 215,
                 "owner": "areal-project",
                 "repo": "AReaL",
-                "stars": 5943,
+                "stars": 5945,
                 "topics": [
                   "agent",
                   "llm",
@@ -3735,8 +3735,8 @@
                 "id": 922406522,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-25T23:36:40Z",
-                "open_issues": 213,
+                "last_commit": "2026-12-01T23:56:40Z",
+                "open_issues": 214,
                 "owner": "rllm-org",
                 "repo": "rllm",
                 "stars": 5936,
@@ -3771,11 +3771,11 @@
                 "id": 998697045,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-30T10:18:33Z",
-                "open_issues": 278,
+                "last_commit": "2026-12-02T03:00:30Z",
+                "open_issues": 274,
                 "owner": "sgl-project",
                 "repo": "SpecForge",
-                "stars": 1302,
+                "stars": 1304,
                 "topics": [
                   "eagle",
                   "eagle3",
@@ -3831,11 +3831,11 @@
                 "id": 1019793048,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-25T21:18:57Z",
-                "open_issues": 179,
+                "last_commit": "2026-12-01T06:33:58Z",
+                "open_issues": 185,
                 "owner": "thinking-machines-lab",
                 "repo": "tinker-cookbook",
-                "stars": 4382,
+                "stars": 4396,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:21:21.736Z"
@@ -3852,11 +3852,11 @@
                 "id": 991939049,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T01:14:37Z",
-                "open_issues": 152,
+                "last_commit": "2026-12-02T03:02:51Z",
+                "open_issues": 155,
                 "owner": "alibaba",
                 "repo": "ROLL",
-                "stars": 3461,
+                "stars": 3462,
                 "topics": [
                   "agentic",
                   "rlhf",
@@ -3898,7 +3898,7 @@
                 "id": 625621584,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T19:50:25Z",
+                "last_commit": "2026-12-02T04:06:40Z",
                 "open_issues": 15,
                 "owner": "erfanzar",
                 "repo": "EasyDeL",
@@ -3958,7 +3958,7 @@
                 "open_issues": 9,
                 "owner": "siyan-zhao",
                 "repo": "OPSD",
-                "stars": 726,
+                "stars": 730,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:21:21.736Z"
@@ -3979,7 +3979,7 @@
                 "open_issues": 4,
                 "owner": "ali-vilab",
                 "repo": "DiffusionOPD",
-                "stars": 197,
+                "stars": 198,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:21:21.736Z"
@@ -4086,7 +4086,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T21:39:32.276Z",
+    "last_updated": "2026-12-02T06:07:07.852Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated collection of papers, technical reports, frameworks, and tools for on-policy distillation (OPD) of large language models",
@@ -4098,7 +4098,7 @@
       "open_issues": 10,
       "owner": "chrisliu298",
       "repo": "awesome-on-policy-distillation",
-      "stars": 928,
+      "stars": 927,
       "topics": [
         "awesome",
         "awesome-list",
